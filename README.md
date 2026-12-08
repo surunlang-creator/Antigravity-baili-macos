@@ -15,6 +15,17 @@ SHA-256: 9d6581bad57a9ee0e0f4e27cc8f6f3167d87690802d6869940359c5b5fa1ac94
 
 也可以直接 clone 本仓库，App 就在 `Antigravity · 白璃流光.app`（仓库里是完整包，含全部影片，所以有 146 MB）。
 
+### 通过 npm 下载
+
+用 npm 下载器取回同一个安装包（脚本内置 SHA-256 校验）：
+
+```bash
+npx antigravity-baili-macos@1.3.11            # 下载 ZIP 到当前目录并校验
+npx antigravity-baili-macos@1.3.11 --url      # 只打印下载地址
+```
+
+npm 包（[antigravity-baili-macos](https://www.npmjs.com/package/antigravity-baili-macos)）只包含约 5 KB 的下载脚本，App 本体仍来自上面的 GitHub Release。
+
 ## 它是什么
 
 官方 Antigravity 是 Google 的 AI 编程客户端（Electron）。本项目是一个**外置伴侣程序**，分两层工作：
