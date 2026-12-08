@@ -5,7 +5,25 @@
 
 ![Antigravity · 白璃流光 演示](assets/antigravity-demo.gif)
 
-## 下载
+## 安装
+
+### 方式一：一行命令（npm）
+
+```bash
+npx antigravity-baili-macos@latest
+```
+
+脚本会从本仓库 Release 下载 `Antigravity-Baili-Glow-v1.3.11-arm64.zip` 到当前目录，并用内置 SHA-256 校验。下载后解压、拖进 `/Applications`：
+
+```bash
+unzip Antigravity-Baili-Glow-v1.3.11-arm64.zip
+mv "Antigravity · 白璃流光.app" /Applications/
+xattr -dr com.apple.quarantine "/Applications/Antigravity · 白璃流光.app"   # 首次打开提示「已损坏」时执行
+```
+
+`npx antigravity-baili-macos@latest --url` 只打印下载地址；`--out <目录>` 可指定保存位置。
+
+### 方式二：直接下载
 
 **[⬇ 下载 macOS 完整包 v1.3.11（约 143 MB）](https://github.com/surunlang-creator/Antigravity-baili-macos/releases/download/v1.3.11/Antigravity-Baili-Glow-v1.3.11-arm64.zip)**
 
@@ -15,16 +33,7 @@ SHA-256: 9d6581bad57a9ee0e0f4e27cc8f6f3167d87690802d6869940359c5b5fa1ac94
 
 也可以直接 clone 本仓库，App 就在 `Antigravity · 白璃流光.app`（仓库里是完整包，含全部影片，所以有 146 MB）。
 
-### 通过 npm 下载
-
-用 npm 下载器取回同一个安装包（脚本内置 SHA-256 校验）：
-
-```bash
-npx antigravity-baili-macos@1.3.11            # 下载 ZIP 到当前目录并校验
-npx antigravity-baili-macos@1.3.11 --url      # 只打印下载地址
-```
-
-npm 包（[antigravity-baili-macos](https://www.npmjs.com/package/antigravity-baili-macos)）只包含约 5 KB 的下载脚本，App 本体仍来自上面的 GitHub Release。
+> npm 包（[antigravity-baili-macos](https://www.npmjs.com/package/antigravity-baili-macos)）只包含约 5 KB 的下载脚本，App 本体仍来自上面的 GitHub Release。
 
 ## 它是什么
 
