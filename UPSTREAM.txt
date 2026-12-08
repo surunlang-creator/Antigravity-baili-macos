@@ -1,0 +1,2 @@
+Derived from https://github.com/wynneceles/ai-boot-animations/tree/b624d2acecb4f79aeb8493a9945f108778965608/codex
+Modified 2026-11-25: preset catalog, imports, menu, startup integration.
